@@ -3,14 +3,11 @@
   <div style="display: inline_block">
     <h2>⚡️ A Few Quick Facts:</h2> 
     •  🔭 I’m currently working with: Wordpress (Custom themes, Elementor, ACF PRO), React JS <br>
-    •  💬 Using: different type of resources for studying <br>
-    •  🌱 I’m currently studying C++, Next JS <br>
+    •  🌱 I’m currently studying NextJS, Python <br>
     •  🔥 Pet project <a href="https://clever-pony-50acde.netlify.app/">Agrodrones company</a><br>
     •  🔥 Pet project <a href="https://maria-ukr.github.io/rifles/">The Weapons And Ammunition shop</a><br>
     •  🔥 Pet project <a href="https://maria-ukr.github.io/atom/">ATOM</a><br>
     •  🚀 Current pet project with Next.js <a href="https://github.com/Maria-ukr/ideal-house">Ideal house</a><br>
-    
-   <h6> •  😄 Fun fact: I'm starting to enjoy flying in the Liftoff simulator</h6>
   </div>
 </div>
 <br>
